@@ -11,7 +11,7 @@ the project structure is like the following:
 - requirements.txt : has all the dependencies so you can download them as below
 
 
-How Nermine and my Meryem should set it up:
+How Nermine and Meryem should set it up:
 create the project folder and go to it in the terminal (cd)
 python -m venv venv
 venv\Scripts\activate 
